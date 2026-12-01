@@ -1,6 +1,9 @@
-n = int(input())
-arr = input().split()
+text = input()
+
+arr = text.lower().split()
 
 arr.sort(key=lambda x: len(x))
 
-print(" ".join(arr))
+result = " ".join(arr)
+
+print(result.capitalize())
